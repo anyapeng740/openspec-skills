@@ -44,19 +44,19 @@ openspec --version
 适用于支持 Agent Skills 标准的客户端（Codex、Claude Code、Cursor、Antigravity 等）：
 
 ```bash
-npx skills add anyapeng740/skills
+npx skills add anyapeng740/openspec-skills
 ```
 
 按需只安装单个技能时可加 `--skill`，例如：
 
 ```bash
-npx skills add anyapeng740/skills --skill openspec-propose
+npx skills add anyapeng740/openspec-skills --skill openspec-propose
 ```
 
 ### 方式二：克隆仓库并复制到项目目录（项目级）
 
 ```bash
-git clone https://github.com/anyapeng740/skills.git /tmp/openspec-skills
+git clone https://github.com/anyapeng740/openspec-skills.git /tmp/openspec-skills
 
 # 通用 Agent / Codex / Antigravity（复制到项目根目录的 .agents/skills/）
 mkdir -p .agents/skills
