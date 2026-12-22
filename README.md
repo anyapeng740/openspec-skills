@@ -2,6 +2,8 @@
 
 基于 OpenSpec `1.12.0` 官方工作流技能定制，使 `openspec/changes/` 下的活动变更目录默认采用**简短中文名**（例如 `新增用户认证`、`优化接口缓存刷新`），方便团队在文件树中直观阅读和管理需求。
 
+> 📘 **详细使用与替换教程（含直接发给 AI 的一键替换提示词、替换官方 OpenSpec 步骤及回退方法）**：见 [使用教程.md](./使用教程.md)
+
 ## 为什么需要这套定制技能
 
 OpenSpec CLI 的 `openspec new change "<name>"` 仅校验并允许小写英文 `kebab-case`，直接传入中文会报错；但 OpenSpec CLI 的其余命令（`list`、`status`、`instructions`、`validate --strict`、`show`、`doctor`、`archive`）均原生支持中文目录名。
